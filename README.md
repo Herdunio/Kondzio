@@ -1,0 +1,2 @@
+# Kondzio
+budowa kondensatora stabilizującego
