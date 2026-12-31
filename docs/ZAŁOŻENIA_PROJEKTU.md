@@ -298,6 +298,18 @@ Cena zauważonego produktu w polskiej ofercie: około 3400 zł — informacja or
 - interfejs diagnostyczny;
 - pomiary instalacji samochodowej.
 
+### Aktualizacja statusu — 2026-12-31
+
+- Wykonano weryfikację katalogową Rubycon MXG, IPB017N10N5LF, LM74800-Q1, LM5069 i INA240A1-Q1 oraz obliczenia banku, precharge, SOA QPRE i strat QMAIN.
+- Odrzucono użycie pojedynczego IPB017N10N5LF jako liniowego QPRE ograniczającego prąd ładowania do około 40 A.
+- Ustalono, że QPRE powinien być pełni załączonym przełącznikiem za kwalifikowanym rezystorem impulsowym albo wymagać nowej, pełnej analizy SOA.
+- Ustalono, że LM74800-Q1 i LM5069 nie mogą współdzielić sterowania jednej bramki.
+- Ustalono, że INA240A1-Q1 jest pomiarem diagnostycznym, a sprzętowe OCP musi być niezależne od INA, STM32 i firmware.
+- Weryfikacja nie zamyka BOM ani PCB. Szczegółowy rejestr wykonanych prac znajduje się w [rejestrze postępu](POSTEP_PRAC.md).
+
+**Podpis wpisu:** Manus AI
+**Data:** 2026-12-31
+
 ---
 
 **Reguła aktualizacji:** każdą nową decyzję należy dopisać do rejestru decyzji i oznaczyć jako ustaloną, kandydacką albo otwartą. Zmiana zatwierdzonego założenia wymaga jawnego odnotowania, co zostało zmienione i dlaczego.

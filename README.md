@@ -7,6 +7,7 @@ To nie jest projekt „większej rurki” ani samego banku kondensatorów. Celem
 ## Dokumentacja projektu
 
 - [Założenia, stan ustaleń i plan rozwoju](docs/ZAŁOŻENIA_PROJEKTU.md)
+- [Rejestr postępu prac](docs/POSTEP_PRAC.md)
 
 ## Zasada prowadzenia projektu
 
